@@ -20,16 +20,17 @@ László Pere's original [Gtkdialog homepage](http://linux.pte.hu/~pipas/gtkdial
 
 ## Widget Reference ##
 
-|   [button](button)   | [checkbox](checkbox) |   [colorbutton](colorbutton)   |  [combobox](combobox)  |
-|        :---:         |        :---:         |             :---:              |         :---:          |
-| [comboboxentry](comboboxentry) | [comboboxtext](comboboxtext) | [edit](edit) |     [entry](entry)     |
-| [eventbox](eventbox) | [expander](expander) |    [fontbutton](fontbutton)    |     [frame](frame)     |
-|     [hbox](hbox)     |   [hscale](hscale)   |    [hseparator](hseparator)    |      [list](list)      |
-|   [menu](menu)   | [menubar](menubar) | [menuitem](menuitem) | [menuitemseparator](menuitemseparator) |
-| [notebook](notebook) |   [pixmap](pixmap)   | [progressbar](progressbar) | [radiobutton](radiobutton) |
-| [spinbutton](spinbutton) | [statusbar](statusbar) |      [table](table)      |  [terminal](terminal)  |
-|     [text](text)     |    [timer](timer)    |  [togglebutton](togglebutton)  |      [tree](tree)      |
-|     [vbox](vbox)     |   [vscale](vscale)   |    [vseparator](vseparator)    |    [window](window)    |
+|          Widgets (b-e)         |       Widgets (e-m)       |             Widgets (m-t)              |        Widgets (t-w)         |
+|             :---:              |           :---:          |                 :---:                  |            :---:             |
+|        [button](button)        |   [expander](expander)   |          [menuitem](menuitem)          |     [terminal](terminal)     |
+|      [checkbox](checkbox)      | [fontbutton](fontbutton) | [menuitemseparator](menuitemseparator) |         [text](text)         |
+|   [colorbutton](colorbutton)   |      [frame](frame)      |          [notebook](notebook)          |        [timer](timer)        |
+|       [combobox](combobox)     |       [hbox](hbox)       |            [pixmap](pixmap)            | [togglebutton](togglebutton) |
+| [comboboxentry](comboboxentry) |     [hscale](hscale)     |       [progressbar](progressbar)       |         [tree](tree)         |
+|  [comboboxtext](comboboxtext)  | [hseparator](hseparator) |       [radiobutton](radiobutton)       |         [vbox](vbox)         |
+|          [edit](edit)          |       [list](list)       |        [spinbutton](spinbutton)        |       [vscale](vscale)       |
+|         [entry](entry)         |       [menu](menu)       |         [statusbar](statusbar)         |   [vseparator](vseparator)   |  
+|      [eventbox](eventbox)      |    [menubar](menubar)    |             [table](table)             |       [window](window)       |
 
 ## Tutorial ##
 
