@@ -10,6 +10,8 @@ As of 2013-04-02 Thunor had added GTK+ 3 support but not support for loading gtk
 
 There is a development forum available [here](http://www.murga-linux.com/puppy/viewtopic.php?t=69188).
 
+As of 2021-11-10 @dimkr and @01micko have added basic Wayland compositor support for layers and screen anchoring (GTK+ 3 only).
+
 ## Documentation ##
 
 HTML documentation is in the doc/reference directory, and examples are in the examples directory. (The examples may be out of date and need testing.)
