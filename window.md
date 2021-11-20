@@ -35,7 +35,9 @@ The following custom tag attributes are available:
 | block-function-signals | Block signal emissions from functions | `true` or `false` | 0.7.21 |
 | file-monitor | Emit signal when input file(s) change | `true` or `false` | 0.8.1 |
 | auto-refresh | Auto refresh when input file(s) change | `true` or `false` | 0.8.1 |
-
+| layer | Layer to render on Wayland desktop (Wayland only) | `background`, `bottom`, `top` or `overlay` | 0.8.4 |
+| edge | Edge or corner on Wayland desktop (Wayland only) | `bottomleft`, `left`, `topleft`, `top` | 0.8.4 |
+| edge (continued) | | `topright`, `right`, `bottomright`, `bottom` | |
 ## Directives ##
 
 Some of these may have tag attribute equivalents.
@@ -115,6 +117,13 @@ true means "true", "yes" or a non-zero value, false means "false", "no" or zero,
 This widget is a container which accepts only one child widget so you may require that to be an hbox or vbox.
 
 This widget has a default border width of 5 which can be overridden with the "[border-width](http://developer.gnome.org/gtk2/2.24/GtkContainer.html#GtkContainer--border-width)" tag attribute.
+
+Support for Wayland compositors is only available if you build against `gtk-3` using the `meson` build system instead of gnu `autotools`,  however `gtkdialog` will still work if using `autotools` and `gtk-3`, just without Wayland modifications. 
+
+Notes for Wayland -
+ -  `-G, --geometry` CLI option does not work on Wayland.
+ - tag attribute `decorated` is ignored on Wayland
+
 
 
 ---
