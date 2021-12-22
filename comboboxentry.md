@@ -1,6 +1,6 @@
 # comboboxentry widget #
 
-A [GtkComboBoxEntry](http://developer.gnome.org/gtk2/2.24/GtkComboBoxEntry.html)
+A [GtkComboBoxEntry](http://developer-old.gnome.org/gtk2/2.24/GtkComboBoxEntry.html)
 
 
 ---
@@ -27,7 +27,7 @@ A [GtkComboBoxEntry](http://developer.gnome.org/gtk2/2.24/GtkComboBoxEntry.html)
 
 ## Tag Attributes ##
 
-See the [GtkComboBoxEntry](http://developer.gnome.org/gtk2/2.24/GtkComboBoxEntry.html#GtkComboBoxEntry.object-hierarchy) widget and ancestor class properties.
+See the [GtkComboBoxEntry](http://developer-old.gnome.org/gtk2/2.24/GtkComboBoxEntry.html#GtkComboBoxEntry.object-hierarchy) widget and ancestor class properties.
 
 The following custom tag attributes are available:
 
@@ -71,15 +71,15 @@ Some of these may have tag attribute equivalents.
 
 ## Signals ##
 
-The default signal is "[changed](http://developer.gnome.org/gtk2/2.24/GtkComboBox.html#GtkComboBox-changed)", emitted when the active item is changed and when typing into the entry.
+The default signal is "[changed](http://developer-old.gnome.org/gtk2/2.24/GtkComboBox.html#GtkComboBox-changed)", emitted when the active item is changed and when typing into the entry.
 
-The "[activate](http://developer.gnome.org/gtk2/2.24/GtkEntry.html#GtkEntry-activate)" signal is emitted when the user activates the entry with the Enter key.
+The "[activate](http://developer-old.gnome.org/gtk2/2.24/GtkEntry.html#GtkEntry-activate)" signal is emitted when the user activates the entry with the Enter key.
 
 The "file-changed" signal is emitted if file-monitor is true and the input file being monitored has changed.
 
 The following signals are connected-up for all widgets:
 
-[button-press-event](http://developer.gnome.org/gtk2/2.24/GtkWidget.html#GtkWidget-button-press-event), [button-release-event](http://developer.gnome.org/gtk2/2.24/GtkWidget.html#GtkWidget-button-release-event), [configure-event](http://developer.gnome.org/gtk2/2.24/GtkWidget.html#GtkWidget-configure-event), [enter-notify-event](http://developer.gnome.org/gtk2/2.24/GtkWidget.html#GtkWidget-enter-notify-event), [leave-notify-event](http://developer.gnome.org/gtk2/2.24/GtkWidget.html#GtkWidget-leave-notify-event), [focus-in-event](http://developer.gnome.org/gtk2/2.24/GtkWidget.html#GtkWidget-focus-in-event), [focus-out-event](http://developer.gnome.org/gtk2/2.24/GtkWidget.html#GtkWidget-focus-out-event), [hide](http://developer.gnome.org/gtk2/2.24/GtkWidget.html#GtkWidget-hide), [show](http://developer.gnome.org/gtk2/2.24/GtkWidget.html#GtkWidget-show), [realize](http://developer.gnome.org/gtk2/2.24/GtkWidget.html#GtkWidget-realize), [key-press-event](http://developer.gnome.org/gtk2/2.24/GtkWidget.html#GtkWidget-key-press-event), [key-release-event](http://developer.gnome.org/gtk2/2.24/GtkWidget.html#GtkWidget-key-release-event), [map-event](http://developer.gnome.org/gtk2/2.24/GtkWidget.html#GtkWidget-map-event), [unmap-event](http://developer.gnome.org/gtk2/2.24/GtkWidget.html#GtkWidget-unmap-event)
+[button-press-event](http://developer-old.gnome.org/gtk2/2.24/GtkWidget.html#GtkWidget-button-press-event), [button-release-event](http://developer-old.gnome.org/gtk2/2.24/GtkWidget.html#GtkWidget-button-release-event), [configure-event](http://developer-old.gnome.org/gtk2/2.24/GtkWidget.html#GtkWidget-configure-event), [enter-notify-event](http://developer-old.gnome.org/gtk2/2.24/GtkWidget.html#GtkWidget-enter-notify-event), [leave-notify-event](http://developer-old.gnome.org/gtk2/2.24/GtkWidget.html#GtkWidget-leave-notify-event), [focus-in-event](http://developer-old.gnome.org/gtk2/2.24/GtkWidget.html#GtkWidget-focus-in-event), [focus-out-event](http://developer-old.gnome.org/gtk2/2.24/GtkWidget.html#GtkWidget-focus-out-event), [hide](http://developer-old.gnome.org/gtk2/2.24/GtkWidget.html#GtkWidget-hide), [show](http://developer-old.gnome.org/gtk2/2.24/GtkWidget.html#GtkWidget-show), [realize](http://developer-old.gnome.org/gtk2/2.24/GtkWidget.html#GtkWidget-realize), [key-press-event](http://developer-old.gnome.org/gtk2/2.24/GtkWidget.html#GtkWidget-key-press-event), [key-release-event](http://developer-old.gnome.org/gtk2/2.24/GtkWidget.html#GtkWidget-key-release-event), [map-event](http://developer-old.gnome.org/gtk2/2.24/GtkWidget.html#GtkWidget-map-event), [unmap-event](http://developer-old.gnome.org/gtk2/2.24/GtkWidget.html#GtkWidget-unmap-event)
 
 ## Functions ##
 
@@ -107,7 +107,7 @@ The following general functions can be performed by any widget capable of emitti
 | exit | Exit dialog | A value for the `EXIT` variable |  |
 | closewindow | Close dialog | Variable name |  |
 | launch | Launch dialog | Variable name |  |
-| presentwindow | [Present](http://developer.gnome.org/gtk2/2.24/GtkWindow.html#gtk-window-present) dialog | Variable name | 0.8.1 |
+| presentwindow | [Present](http://developer-old.gnome.org/gtk2/2.24/GtkWindow.html#gtk-window-present) dialog | Variable name | 0.8.1 |
 
 ## Conditions ##
 

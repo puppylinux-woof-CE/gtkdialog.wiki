@@ -1,6 +1,6 @@
 # separator widget #
 
-A [GtkSeparatorMenuItem](http://developer.gnome.org/gtk2/2.24/GtkSeparatorMenuItem.html)
+A [GtkSeparatorMenuItem](http://developer-old.gnome.org/gtk2/2.24/GtkSeparatorMenuItem.html)
 
 
 ---

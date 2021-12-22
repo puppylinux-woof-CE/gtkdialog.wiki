@@ -1,6 +1,6 @@
 # hseparator widget #
 
-A [GtkHSeparator](http://developer.gnome.org/gtk2/2.24/GtkHSeparator.html)
+A [GtkHSeparator](http://developer-old.gnome.org/gtk2/2.24/GtkHSeparator.html)
 
 
 ---
@@ -17,7 +17,7 @@ A [GtkHSeparator](http://developer.gnome.org/gtk2/2.24/GtkHSeparator.html)
 
 ## Tag Attributes ##
 
-See the [GtkHSeparator](http://developer.gnome.org/gtk2/2.24/GtkHSeparator.html#GtkHSeparator.object-hierarchy) widget and ancestor class properties.
+See the [GtkHSeparator](http://developer-old.gnome.org/gtk2/2.24/GtkHSeparator.html#GtkHSeparator.object-hierarchy) widget and ancestor class properties.
 
 The following custom tag attributes are available:
 

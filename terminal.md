@@ -1,6 +1,6 @@
 # terminal widget #
 
-A [VteTerminal](http://developer.gnome.org/vte/unstable/VteTerminal.html) packed inside a [GtkScrolledWindow](http://developer.gnome.org/gtk2/2.24/GtkScrolledWindow.html)
+A [VteTerminal](http://developer-old.gnome.org/vte/unstable/VteTerminal.html) packed inside a [GtkScrolledWindow](http://developer-old.gnome.org/gtk2/2.24/GtkScrolledWindow.html)
 
 
 ---
@@ -26,7 +26,7 @@ A [VteTerminal](http://developer.gnome.org/vte/unstable/VteTerminal.html) packed
 
 ## Tag Attributes ##
 
-See the [VteTerminal](http://developer.gnome.org/vte/unstable/VteTerminal.html#VteTerminal.object-hierarchy) widget and ancestor class properties.
+See the [VteTerminal](http://developer-old.gnome.org/vte/unstable/VteTerminal.html#VteTerminal.object-hierarchy) widget and ancestor class properties.
 
 The following custom tag attributes are available:
 
@@ -76,13 +76,13 @@ Some of these may have tag attribute equivalents.
 
 ## Signals ##
 
-The default signal is "[child-exited](http://developer.gnome.org/vte/unstable/VteTerminal.html#VteTerminal-child-exited)", emitted when the terminal detects that the child has exited.
+The default signal is "[child-exited](http://developer-old.gnome.org/vte/unstable/VteTerminal.html#VteTerminal-child-exited)", emitted when the terminal detects that the child has exited.
 
 The "file-changed" signal is emitted if file-monitor is true and the input file being monitored has changed.
 
 The following signals are connected-up for all widgets:
 
-[button-press-event](http://developer.gnome.org/gtk2/2.24/GtkWidget.html#GtkWidget-button-press-event), [button-release-event](http://developer.gnome.org/gtk2/2.24/GtkWidget.html#GtkWidget-button-release-event), [configure-event](http://developer.gnome.org/gtk2/2.24/GtkWidget.html#GtkWidget-configure-event), [enter-notify-event](http://developer.gnome.org/gtk2/2.24/GtkWidget.html#GtkWidget-enter-notify-event), [leave-notify-event](http://developer.gnome.org/gtk2/2.24/GtkWidget.html#GtkWidget-leave-notify-event), [focus-in-event](http://developer.gnome.org/gtk2/2.24/GtkWidget.html#GtkWidget-focus-in-event), [focus-out-event](http://developer.gnome.org/gtk2/2.24/GtkWidget.html#GtkWidget-focus-out-event), [hide](http://developer.gnome.org/gtk2/2.24/GtkWidget.html#GtkWidget-hide), [show](http://developer.gnome.org/gtk2/2.24/GtkWidget.html#GtkWidget-show), [realize](http://developer.gnome.org/gtk2/2.24/GtkWidget.html#GtkWidget-realize), [key-press-event](http://developer.gnome.org/gtk2/2.24/GtkWidget.html#GtkWidget-key-press-event), [key-release-event](http://developer.gnome.org/gtk2/2.24/GtkWidget.html#GtkWidget-key-release-event), [map-event](http://developer.gnome.org/gtk2/2.24/GtkWidget.html#GtkWidget-map-event), [unmap-event](http://developer.gnome.org/gtk2/2.24/GtkWidget.html#GtkWidget-unmap-event)
+[button-press-event](http://developer-old.gnome.org/gtk2/2.24/GtkWidget.html#GtkWidget-button-press-event), [button-release-event](http://developer-old.gnome.org/gtk2/2.24/GtkWidget.html#GtkWidget-button-release-event), [configure-event](http://developer-old.gnome.org/gtk2/2.24/GtkWidget.html#GtkWidget-configure-event), [enter-notify-event](http://developer-old.gnome.org/gtk2/2.24/GtkWidget.html#GtkWidget-enter-notify-event), [leave-notify-event](http://developer-old.gnome.org/gtk2/2.24/GtkWidget.html#GtkWidget-leave-notify-event), [focus-in-event](http://developer-old.gnome.org/gtk2/2.24/GtkWidget.html#GtkWidget-focus-in-event), [focus-out-event](http://developer-old.gnome.org/gtk2/2.24/GtkWidget.html#GtkWidget-focus-out-event), [hide](http://developer-old.gnome.org/gtk2/2.24/GtkWidget.html#GtkWidget-hide), [show](http://developer-old.gnome.org/gtk2/2.24/GtkWidget.html#GtkWidget-show), [realize](http://developer-old.gnome.org/gtk2/2.24/GtkWidget.html#GtkWidget-realize), [key-press-event](http://developer-old.gnome.org/gtk2/2.24/GtkWidget.html#GtkWidget-key-press-event), [key-release-event](http://developer-old.gnome.org/gtk2/2.24/GtkWidget.html#GtkWidget-key-release-event), [map-event](http://developer-old.gnome.org/gtk2/2.24/GtkWidget.html#GtkWidget-map-event), [unmap-event](http://developer-old.gnome.org/gtk2/2.24/GtkWidget.html#GtkWidget-unmap-event)
 
 ## Functions ##
 
@@ -107,7 +107,7 @@ The following general functions can be performed by any widget capable of emitti
 | exit | Exit dialog | A value for the `EXIT` variable |  |
 | closewindow | Close dialog | Variable name |  |
 | launch | Launch dialog | Variable name |  |
-| presentwindow | [Present](http://developer.gnome.org/gtk2/2.24/GtkWindow.html#gtk-window-present) dialog | Variable name |  |
+| presentwindow | [Present](http://developer-old.gnome.org/gtk2/2.24/GtkWindow.html#gtk-window-present) dialog | Variable name |  |
 
 ## Conditions ##
 
@@ -130,7 +130,7 @@ true means "true", "yes" or a non-zero value, false means "false", "no" or zero,
 
 ## Notes ##
 
-1. There exists an equivalently named "[background-tint-color](http://developer.gnome.org/vte/unstable/VteTerminal.html#VteTerminal--background-tint-color)" VTE property but it doesn't accept strings so it's converted by Gtkdialog.
+1. There exists an equivalently named "[background-tint-color](http://developer-old.gnome.org/vte/unstable/VteTerminal.html#VteTerminal--background-tint-color)" VTE property but it doesn't accept strings so it's converted by Gtkdialog.
 2. The "background-tint-color" and "dim-foreground-color" tag attributes are not permitted when using VTE >= 0.38 (which is the case for gtk3).
 
 This is a non-mandatory widget that requires [libvte](http://ftp.gnome.org/pub/gnome/sources/vte/) support be built into Gtkdialog at compile time.
