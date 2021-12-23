@@ -2,6 +2,7 @@
 
 A [GtkList](http://developer-old.gnome.org/gtk2/2.24/GtkList.html) packed inside a [GtkViewport](http://developer-old.gnome.org/gtk2/2.24/GtkViewport.html) inside a [GtkScrolledWindow](http://developer-old.gnome.org/gtk2/2.24/GtkScrolledWindow.html)
 
+This widget has been deprecated since GTK+ 2.0 and [tree](tree.md) is recommended as a replacement. **It has been removed from GTK+ 3.0**
 
 ---
 

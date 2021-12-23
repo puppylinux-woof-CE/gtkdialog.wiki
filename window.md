@@ -114,15 +114,19 @@ true means "true", "yes" or a non-zero value, false means "false", "no" or zero,
 
 1. The "title" property constitutes the data for this widget.
 
-This widget is a container which accepts only one child widget so you may require that to be an hbox or vbox.
+2. This widget is a container which accepts only one child widget so you may require that to be an hbox or vbox.
 
-This widget has a default border width of 5 which can be overridden with the "[border-width](http://developer-old.gnome.org/gtk2/2.24/GtkContainer.html#GtkContainer--border-width)" tag attribute.
+3. This widget has a default border width of 5 which can be overridden with the "[border-width](http://developer-old.gnome.org/gtk2/2.24/GtkContainer.html#GtkContainer--border-width)" tag attribute.
+
+## Wayland ##
 
 Support for Wayland compositors is only available if you build against `gtk-3` using the `meson` build system instead of gnu `autotools`,  however `gtkdialog` will still work if using `autotools` and `gtk-3`, just without Wayland modifications. 
 
-Notes for Wayland -
- -  `-G, --geometry` CLI option does not work on Wayland.
- - tag attribute `decorated` is ignored on Wayland
+### Notes for Wayland ###
+
+1. `-G, --geometry` CLI option does not work on Wayland. Used `edge`
+
+2. tag attribute `decorated` is ignored on Wayland. Use `layer`
 
 
 

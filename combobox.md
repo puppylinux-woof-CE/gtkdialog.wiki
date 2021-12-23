@@ -2,6 +2,7 @@
 
 A [GtkCombo](http://developer-old.gnome.org/gtk2/2.24/GtkCombo.html)
 
+This widget has been deprecated since GTK+ 2.4 and [comboboxtext](comboboxtext.md) or [comboboxentry](comboboxentry.md) are recommended as replacements. **It has been removed from GTK+ 3.0**
 
 ---
 
