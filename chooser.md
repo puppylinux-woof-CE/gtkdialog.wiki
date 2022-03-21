@@ -1,6 +1,6 @@
 # checkbox widget #
 
-A [GtkCheckButton](http://developer-old.gnome.org/gtk2/2.24/GtkCheckButton.html)
+A [GtkFileChooserWidget](http://developer-old.gnome.org/gtk2/2.24/GtkFileChooserWidget.html) that uses [GtkFileChooser](http://developer-old.gnome.org/gtk2/2.24/GtkFileChooser.html)
 
 
 ---
