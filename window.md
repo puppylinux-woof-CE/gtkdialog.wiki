@@ -35,8 +35,8 @@ The following custom tag attributes are available:
 | block-function-signals | Block signal emissions from functions | `true` or `false` | 0.7.21 |
 | file-monitor | Emit signal when input file(s) change | `true` or `false` | 0.8.1 |
 | auto-refresh | Auto refresh when input file(s) change | `true` or `false` | 0.8.1 |
-| layer | Layer to render on Wayland desktop (Wayland only) | `background`, `bottom`, `top` or `overlay` | 0.8.4 |
-| edge | Edge or corner on Wayland desktop (Wayland only) | `bottomleft`, `left`, `topleft`, `top` | 0.8.4 |
+| layer | Layer to render on Wayland desktop (Wayland only) | `background`, `bottom`, `top` or `overlay` | 0.8.5 |
+| edge | Edge or corner on Wayland desktop (Wayland only) | `bottomleft`, `left`, `topleft`, `top` | 0.8.5 |
 | edge (continued) | | `topright`, `right`, `bottomright`, `bottom` | |
 ## Directives ##
 
@@ -107,6 +107,8 @@ The following conditions can be used within the condition attribute of action di
 | sensitive\_is\_false(_argument_) | Sensitive state of widget | Variable name | 0.8.3 |
 | visible\_is\_true(_argument_) | Visible state of widget | Variable name | 0.8.3 |
 | visible\_is\_false(_argument_) | Visible state of widget | Variable name | 0.8.3 |
+| variable_is_true(argument) | Value of widget | Variable name | 0.8.5 |
+| variable_is_false(argument) | Value of widget | Variable name | 0.8.5|
 
 true means "true", "yes" or a non-zero value, false means "false", "no" or zero, therefore the shell command is expected to echo one of these values to stdout.
 

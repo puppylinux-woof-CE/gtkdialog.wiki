@@ -12,6 +12,8 @@ There is a development forum available [here](http://www.murga-linux.com/puppy/v
 
 As of 2021-11-10 @dimkr and @01micko have added basic Wayland compositor support for layers and screen anchoring (GTK+ 3 only).
 
+As of 2022-01-15 @step- has improved and fixed bugs in the chooser, edit, text and terminal widgets as well as added backend fixes and enhancements.
+
 ## Documentation ##
 
 HTML documentation is in the doc/reference directory, and examples are in the examples directory. (The examples may be out of date and need testing.)
@@ -22,17 +24,18 @@ László Pere's original [Gtkdialog homepage](http://linux.pte.hu/~pipas/gtkdial
 
 ## Widget Reference ##
 
-|          Widgets (b-e)         |       Widgets (e-m)       |             Widgets (m-t)              |        Widgets (t-w)         |
+|          Widgets (b-e)         |       Widgets (e-m)      |             Widgets (m-t)              |        Widgets (t-w)         |
 |             :---:              |           :---:          |                 :---:                  |            :---:             |
 |        [button](button)        |   [expander](expander)   |          [menuitem](menuitem)          |     [terminal](terminal)     |
 |      [checkbox](checkbox)      | [fontbutton](fontbutton) | [menuitemseparator](menuitemseparator) |         [text](text)         |
-|   [colorbutton](colorbutton)   |      [frame](frame)      |          [notebook](notebook)          |        [timer](timer)        |
-|       [combobox](combobox)     |       [hbox](hbox)       |            [pixmap](pixmap)            | [togglebutton](togglebutton) |
-| [comboboxentry](comboboxentry) |     [hscale](hscale)     |       [progressbar](progressbar)       |         [tree](tree)         |
-|  [comboboxtext](comboboxtext)  | [hseparator](hseparator) |       [radiobutton](radiobutton)       |         [vbox](vbox)         |
-|          [edit](edit)          |       [list](list)       |        [spinbutton](spinbutton)        |       [vscale](vscale)       |
-|         [entry](entry)         |       [menu](menu)       |         [statusbar](statusbar)         |   [vseparator](vseparator)   |  
-|      [eventbox](eventbox)      |    [menubar](menubar)    |             [table](table)             |       [window](window)       |
+|       [chooser](chooser)       |      [frame](frame)      |          [notebook](notebook)          |        [timer](timer)        |
+|   [colorbutton](colorbutton)   |       [hbox](hbox)       |            [pixmap](pixmap)            | [togglebutton](togglebutton) |
+|       [combobox](combobox)     |     [hscale](hscale)     |       [progressbar](progressbar)       |         [tree](tree)         |
+| [comboboxentry](comboboxentry) | [hseparator](hseparator) |       [radiobutton](radiobutton)       |         [vbox](vbox)         |
+|  [comboboxtext](comboboxtext)  |       [list](list)       |        [spinbutton](spinbutton)        |       [vscale](vscale)       |
+|          [edit](edit)          |       [menu](menu)       |         [statusbar](statusbar)         |   [vseparator](vseparator)   |  
+|         [entry](entry)         |    [menubar](menubar)    |             [table](table)             |       [window](window)       |
+|      [eventbox](eventbox)      |                          |                                        |                              |
 
 ## Tutorial ##
 

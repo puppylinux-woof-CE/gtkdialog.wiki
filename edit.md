@@ -38,6 +38,7 @@ The following custom tag attributes are available:
 | auto-refresh | Auto refresh when input file(s) change | `true` or `false` | 0.8.1 |
 | hscrollbar-policy | Policy for the horizontal scrollbar | `0`, `1`, `2` (always, automatic, never) | 0.8.1 |
 | vscrollbar-policy | Policy for the vertical scrollbar | `0`, `1`, `2` (always, automatic, never) | 0.8.1 |
+| scroll-to-bottom | Scroll to bottom on refresh | true or false | 0.8.5 |
 
 ## Directives ##
 
@@ -111,6 +112,8 @@ The following conditions can be used within the condition attribute of action di
 | sensitive\_is\_false(_argument_) | Sensitive state of widget | Variable name | 0.8.3 |
 | visible\_is\_true(_argument_) | Visible state of widget | Variable name | 0.8.3 |
 | visible\_is\_false(_argument_) | Visible state of widget | Variable name | 0.8.3 |
+| variable_is_true(argument) | Value of widget | Variable name | 0.8.5 |
+| variable_is_false(argument) | Value of widget | Variable name | 0.8.5|
 
 true means "true", "yes" or a non-zero value, false means "false", "no" or zero, therefore the shell command is expected to echo one of these values to stdout.
 

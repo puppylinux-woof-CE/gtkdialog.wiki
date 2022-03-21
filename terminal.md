@@ -47,6 +47,7 @@ The following custom tag attributes are available:
 | dim-foreground-color<sup>[2]</sup> | Dim text foreground colour | A standard name,  _#rgb_ or  _#rrggbb_ |  |
 | cursor-background-color | Cursor background colour | A standard name,  _#rgb_ or  _#rrggbb_ |  |
 | highlight-background-color | Highlighted text background colour | A standard name,  _#rgb_ or  _#rrggbb_ |  |
+| highlight-foreground-color | Highlighted text background colour | A standard name,  _#rgb_ or  _#rrggbb_ | 0.8.5, gtk3 only |
 | argv? | Arguments starting at argv0 (command) | Example: `/bin/sh` |  |
 | envv? | Environment variables starting at envv0 | Example: `MESSAGE=Hello` |  |
 
@@ -125,6 +126,8 @@ The following conditions can be used within the condition attribute of action di
 | sensitive\_is\_false(_argument_) | Sensitive state of widget | Variable name | 0.8.3 |
 | visible\_is\_true(_argument_) | Visible state of widget | Variable name | 0.8.3 |
 | visible\_is\_false(_argument_) | Visible state of widget | Variable name | 0.8.3 |
+| variable_is_true(argument) | Value of widget | Variable name | 0.8.5 |
+| variable_is_false(argument) | Value of widget | Variable name | 0.8.5|
 
 true means "true", "yes" or a non-zero value, false means "false", "no" or zero, therefore the shell command is expected to echo one of these values to stdout.
 
