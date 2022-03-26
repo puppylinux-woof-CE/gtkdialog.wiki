@@ -1,7 +1,8 @@
 # fontbutton widget #
 
-A [GtkFontButton](http://developer-old.gnome.org/gtk2/2.24/GtkFontButton.html)
+Gtk2: A [GtkFontButton](https://developer-old.gnome.org/gtk2/2.24/GtkFontButton.html)
 
+Gtk2: A [GtkFontButton](https://docs.gtk.org/gtk3/class.FontButton.html)
 
 ---
 
@@ -26,7 +27,7 @@ A [GtkFontButton](http://developer-old.gnome.org/gtk2/2.24/GtkFontButton.html)
 
 ## Tag Attributes ##
 
-See the [GtkFontButton](http://developer-old.gnome.org/gtk2/2.24/GtkFontButton.html#GtkFontButton.object-hierarchy) widget and ancestor class properties.
+See the GtkFontButton widget and ancestor class properties.
 
 The following custom tag attributes are available:
 
@@ -64,13 +65,14 @@ Some of these may have tag attribute equivalents.
 
 ## Signals ##
 
-The default signal is "[font-set](http://developer-old.gnome.org/gtk2/2.24/GtkFontButton.html#GtkFontButton-font-set)", emitted when the user selects a font.
+The default signal is "font-set" ([Gtk2](https://developer-old.gnome.org/gtk2/2.24/GtkFontButton.html#GtkFontButton-font-set), [Gtk3](https://docs.gtk.org/gtk3/signal.FontButton.font-set.html))", emitted when the user selects a font.
 
 The "file-changed" signal is emitted if file-monitor is true and the input file being monitored has changed.
 
 The following signals are connected-up for all widgets:
 
-[button-press-event](http://developer-old.gnome.org/gtk2/2.24/GtkWidget.html#GtkWidget-button-press-event), [button-release-event](http://developer-old.gnome.org/gtk2/2.24/GtkWidget.html#GtkWidget-button-release-event), [configure-event](http://developer-old.gnome.org/gtk2/2.24/GtkWidget.html#GtkWidget-configure-event), [enter-notify-event](http://developer-old.gnome.org/gtk2/2.24/GtkWidget.html#GtkWidget-enter-notify-event), [leave-notify-event](http://developer-old.gnome.org/gtk2/2.24/GtkWidget.html#GtkWidget-leave-notify-event), [focus-in-event](http://developer-old.gnome.org/gtk2/2.24/GtkWidget.html#GtkWidget-focus-in-event), [focus-out-event](http://developer-old.gnome.org/gtk2/2.24/GtkWidget.html#GtkWidget-focus-out-event), [hide](http://developer-old.gnome.org/gtk2/2.24/GtkWidget.html#GtkWidget-hide), [show](http://developer-old.gnome.org/gtk2/2.24/GtkWidget.html#GtkWidget-show), [realize](http://developer-old.gnome.org/gtk2/2.24/GtkWidget.html#GtkWidget-realize), [key-press-event](http://developer-old.gnome.org/gtk2/2.24/GtkWidget.html#GtkWidget-key-press-event), [key-release-event](http://developer-old.gnome.org/gtk2/2.24/GtkWidget.html#GtkWidget-key-release-event), [map-event](http://developer-old.gnome.org/gtk2/2.24/GtkWidget.html#GtkWidget-map-event), [unmap-event](http://developer-old.gnome.org/gtk2/2.24/GtkWidget.html#GtkWidget-unmap-event)
+__Gtk2:__  [button-press-event](https://developer-old.gnome.org/gtk2/2.24/GtkWidget.html#GtkWidget-button-press-event), [button-release-event](https://developer-old.gnome.org/gtk2/2.24/GtkWidget.html#GtkWidget-button-release-event), [configure-event](https://developer-old.gnome.org/gtk2/2.24/GtkWidget.html#GtkWidget-configure-event), [enter-notify-event](https://developer-old.gnome.org/gtk2/2.24/GtkWidget.html#GtkWidget-enter-notify-event), [leave-notify-event](https://developer-old.gnome.org/gtk2/2.24/GtkWidget.html#GtkWidget-leave-notify-event), [focus-in-event](https://developer-old.gnome.org/gtk2/2.24/GtkWidget.html#GtkWidget-focus-in-event), [focus-out-event](https://developer-old.gnome.org/gtk2/2.24/GtkWidget.html#GtkWidget-focus-out-event), [hide](https://developer-old.gnome.org/gtk2/2.24/GtkWidget.html#GtkWidget-hide), [show](https://developer-old.gnome.org/gtk2/2.24/GtkWidget.html#GtkWidget-show), [realize](https://developer-old.gnome.org/gtk2/2.24/GtkWidget.html#GtkWidget-realize), [key-press-event](https://developer-old.gnome.org/gtk2/2.24/GtkWidget.html#GtkWidget-key-press-event), [key-release-event](https://developer-old.gnome.org/gtk2/2.24/GtkWidget.html#GtkWidget-key-release-event), [map-event](https://developer-old.gnome.org/gtk2/2.24/GtkWidget.html#GtkWidget-map-event), [unmap-event](https://developer-old.gnome.org/gtk2/2.24/GtkWidget.html#GtkWidget-unmap-event)
+__Gtk3:__  [button-press-event](https://docs.gtk.org/gtk3/signal.Widget.button-press-event.html), [button-release-event](https://docs.gtk.org/gtk3/signal.Widget.button-release-event.html), [configure-event](https://docs.gtk.org/gtk3/signal.Widget.configure-event.html), [enter-notify-event](https://docs.gtk.org/gtk3/signal.Widget.enter-notify-event.html), [leave-notify-event](https://docs.gtk.org/gtk3/signal.Widget.leave-notify-event.html), [focus-in-event](https://docs.gtk.org/gtk3/signal.Widget.focus-in-event.html), [focus-out-event](https://docs.gtk.org/gtk3/signal.Widget.focus-out-event.html), [hide](https://docs.gtk.org/gtk3/signal.Widget.hide.html), [show](https://docs.gtk.org/gtk3/signal.Widget.show.html), [realize](https://docs.gtk.org/gtk3/signal.Widget.realize.html), [key-press-event](https://docs.gtk.org/gtk3/signal.Widget.key-press-event.html), [key-release-event](https://docs.gtk.org/gtk3/signal.Widget.key-release-event.html), [map-event](https://docs.gtk.org/gtk3/signal.Widget.map-event.html), [unmap-event](https://docs.gtk.org/gtk3/signal.Widget.unmap-event.html)
 
 ## Functions ##
 
@@ -96,7 +98,7 @@ The following general functions can be performed by any widget capable of emitti
 | exit | Exit dialog | A value for the `EXIT` variable |  |
 | closewindow | Close dialog | Variable name |  |
 | launch | Launch dialog | Variable name |  |
-| presentwindow | [Present](http://developer-old.gnome.org/gtk2/2.24/GtkWindow.html#gtk-window-present) dialog | Variable name |  |
+| presentwindow | [Present](https://developer-old.gnome.org/gtk2/2.24/GtkWindow.html#gtk-window-present) dialog | Variable name |  |
 
 ## Conditions ##
 

@@ -1,7 +1,8 @@
 # pixmap widget #
 
-A [GtkImage](http://developer-old.gnome.org/gtk2/2.24/GtkImage.html)
+Gtk2: A [GtkImage](https://developer-old.gnome.org/gtk2/2.24/GtkImage.html)
 
+Gtk3: A [GtkImage](https://docs.gtk.org/gtk3/class.Image.html)
 
 ---
 
@@ -25,7 +26,7 @@ A [GtkImage](http://developer-old.gnome.org/gtk2/2.24/GtkImage.html)
 
 ## Tag Attributes ##
 
-See the [GtkImage](http://developer-old.gnome.org/gtk2/2.24/GtkImage.html#GtkImage.object-hierarchy) widget and ancestor class properties.
+See the GtkImage widget and ancestor class properties.
 
 The following custom tag attributes are available:
 
@@ -37,7 +38,7 @@ The following custom tag attributes are available:
 | file-monitor | Emit signal when input file(s) change | `true` or `false` | 0.8.1 |
 | auto-refresh | Auto refresh when input file(s) change | `true` or `false` | 0.8.1 |
 | theme-icon-size | The size of the GTK theme icon | An integer > `0` or `-1` to ignore | 0.8.1 |
-| stock-icon-size | The size of the GTK stock icon | `0` to `6` (see [GtkIconSize](http://developer-old.gnome.org/gtk2/2.24/gtk2-Themeable-Stock-Images.html#GtkIconSize)) | 0.8.1 |
+| stock-icon-size | The size of the GTK stock icon | `0` to `6` (see [GtkIconSize](https://developer-old.gnome.org/gtk2/2.24/gtk2-Themeable-Stock-Images.html#GtkIconSize) - Gtk2) | 0.8.1 |
 
 ## Directives ##
 
@@ -51,7 +52,7 @@ Some of these may have tag attribute equivalents.
 | width | Image scaling dimension | An integer > `0` or `-1` to ignore | 0.7.21 |
 | input file | Data input source | Image filename |  |
 | input file icon="_image_"<sup>[1]</sup> | GTK theme icon name |  | 0.7.21 |
-| input file stock="_gtk-image_"<sup>[2]</sup> | GTK stock icon ID | `gtk-about`, `gtk-add`, ... ([full list](http://developer-old.gnome.org/gtk2/2.24/gtk2-Stock-Items.html#GTK-STOCK-ABOUT:CAPS)) |  |
+| input file stock="_gtk-image_"<sup>[2]</sup> | GTK stock icon ID | `gtk-about`, `gtk-add`, ... ([full list](https://developer-old.gnome.org/gtk2/2.24/gtk2-Stock-Items.html#GTK-STOCK-ABOUT:CAPS)) |  |
 | sensitive | Sensitive state | `true` or `false` | 0.7.21 |
 | action signal="_type_" | Execute command on signal | Shell command |  |
 | action signal="_type_" | Perform function on signal | _function_:_parameter_ |  |
@@ -66,7 +67,8 @@ The "file-changed" signal is emitted if file-monitor is true and the input file 
 
 The following signals are connected-up for all widgets:
 
-[button-press-event](http://developer-old.gnome.org/gtk2/2.24/GtkWidget.html#GtkWidget-button-press-event), [button-release-event](http://developer-old.gnome.org/gtk2/2.24/GtkWidget.html#GtkWidget-button-release-event), [configure-event](http://developer-old.gnome.org/gtk2/2.24/GtkWidget.html#GtkWidget-configure-event), [enter-notify-event](http://developer-old.gnome.org/gtk2/2.24/GtkWidget.html#GtkWidget-enter-notify-event), [leave-notify-event](http://developer-old.gnome.org/gtk2/2.24/GtkWidget.html#GtkWidget-leave-notify-event), [focus-in-event](http://developer-old.gnome.org/gtk2/2.24/GtkWidget.html#GtkWidget-focus-in-event), [focus-out-event](http://developer-old.gnome.org/gtk2/2.24/GtkWidget.html#GtkWidget-focus-out-event), [hide](http://developer-old.gnome.org/gtk2/2.24/GtkWidget.html#GtkWidget-hide), [show](http://developer-old.gnome.org/gtk2/2.24/GtkWidget.html#GtkWidget-show), [realize](http://developer-old.gnome.org/gtk2/2.24/GtkWidget.html#GtkWidget-realize), [key-press-event](http://developer-old.gnome.org/gtk2/2.24/GtkWidget.html#GtkWidget-key-press-event), [key-release-event](http://developer-old.gnome.org/gtk2/2.24/GtkWidget.html#GtkWidget-key-release-event), [map-event](http://developer-old.gnome.org/gtk2/2.24/GtkWidget.html#GtkWidget-map-event), [unmap-event](http://developer-old.gnome.org/gtk2/2.24/GtkWidget.html#GtkWidget-unmap-event)
+__Gtk2:__  [button-press-event](https://developer-old.gnome.org/gtk2/2.24/GtkWidget.html#GtkWidget-button-press-event), [button-release-event](https://developer-old.gnome.org/gtk2/2.24/GtkWidget.html#GtkWidget-button-release-event), [configure-event](https://developer-old.gnome.org/gtk2/2.24/GtkWidget.html#GtkWidget-configure-event), [enter-notify-event](https://developer-old.gnome.org/gtk2/2.24/GtkWidget.html#GtkWidget-enter-notify-event), [leave-notify-event](https://developer-old.gnome.org/gtk2/2.24/GtkWidget.html#GtkWidget-leave-notify-event), [focus-in-event](https://developer-old.gnome.org/gtk2/2.24/GtkWidget.html#GtkWidget-focus-in-event), [focus-out-event](https://developer-old.gnome.org/gtk2/2.24/GtkWidget.html#GtkWidget-focus-out-event), [hide](https://developer-old.gnome.org/gtk2/2.24/GtkWidget.html#GtkWidget-hide), [show](https://developer-old.gnome.org/gtk2/2.24/GtkWidget.html#GtkWidget-show), [realize](https://developer-old.gnome.org/gtk2/2.24/GtkWidget.html#GtkWidget-realize), [key-press-event](https://developer-old.gnome.org/gtk2/2.24/GtkWidget.html#GtkWidget-key-press-event), [key-release-event](https://developer-old.gnome.org/gtk2/2.24/GtkWidget.html#GtkWidget-key-release-event), [map-event](https://developer-old.gnome.org/gtk2/2.24/GtkWidget.html#GtkWidget-map-event), [unmap-event](https://developer-old.gnome.org/gtk2/2.24/GtkWidget.html#GtkWidget-unmap-event)
+__Gtk3:__  [button-press-event](https://docs.gtk.org/gtk3/signal.Widget.button-press-event.html), [button-release-event](https://docs.gtk.org/gtk3/signal.Widget.button-release-event.html), [configure-event](https://docs.gtk.org/gtk3/signal.Widget.configure-event.html), [enter-notify-event](https://docs.gtk.org/gtk3/signal.Widget.enter-notify-event.html), [leave-notify-event](https://docs.gtk.org/gtk3/signal.Widget.leave-notify-event.html), [focus-in-event](https://docs.gtk.org/gtk3/signal.Widget.focus-in-event.html), [focus-out-event](https://docs.gtk.org/gtk3/signal.Widget.focus-out-event.html), [hide](https://docs.gtk.org/gtk3/signal.Widget.hide.html), [show](https://docs.gtk.org/gtk3/signal.Widget.show.html), [realize](https://docs.gtk.org/gtk3/signal.Widget.realize.html), [key-press-event](https://docs.gtk.org/gtk3/signal.Widget.key-press-event.html), [key-release-event](https://docs.gtk.org/gtk3/signal.Widget.key-release-event.html), [map-event](https://docs.gtk.org/gtk3/signal.Widget.map-event.html), [unmap-event](https://docs.gtk.org/gtk3/signal.Widget.unmap-event.html)
 
 ## Functions ##
 
@@ -89,7 +91,7 @@ The following general functions can be performed by any widget capable of emitti
 | exit | Exit dialog | A value for the `EXIT` variable |  |
 | closewindow | Close dialog | Variable name |  |
 | launch | Launch dialog | Variable name |  |
-| presentwindow | [Present](http://developer-old.gnome.org/gtk2/2.24/GtkWindow.html#gtk-window-present) dialog | Variable name | 0.8.1 |
+| presentwindow | Present dialog | Variable name | 0.8.1 |
 
 ## Conditions ##
 

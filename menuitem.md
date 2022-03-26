@@ -1,7 +1,8 @@
 # menuitem widget #
 
-A [GtkMenuItem](http://developer-old.gnome.org/gtk2/2.24/GtkMenuItem.html), [GtkCheckMenuItem](http://developer-old.gnome.org/gtk2/2.24/gtk2-gtkcheckmenuitem.html#GtkCheckMenuItem), [GtkRadioMenuItem](http://developer-old.gnome.org/gtk2/2.24/GtkRadioMenuItem.html) or [GtkImageMenuItem](http://developer-old.gnome.org/gtk2/2.24/GtkImageMenuItem.html)
+Gtk2: A [GtkMenuItem](https://developer-old.gnome.org/gtk2/2.24/GtkMenuItem.html), [GtkCheckMenuItem](https://developer-old.gnome.org/gtk2/2.24/gtk2-gtkcheckmenuitem.html#GtkCheckMenuItem), [GtkRadioMenuItem](https://developer-old.gnome.org/gtk2/2.24/GtkRadioMenuItem.html) or [GtkImageMenuItem](https://developer-old.gnome.org/gtk2/2.24/GtkImageMenuItem.html)
 
+Gtk3: A [GtkMenuItem](https://docs.gtk.org/gtk3/class.MenuItem.html), [GtkCheckMenuItem](https://docs.gtk.org/gtk3/class.CheckMenuItem.html), [GtkRadioMenuItem](https://docs.gtk.org/gtk3/class.RadioMenuItem.html) or [GtkImageMenuItem](https://docs.gtk.org/gtk3/class.ImageMenuItem.html)
 
 ---
 
@@ -28,7 +29,7 @@ A [GtkMenuItem](http://developer-old.gnome.org/gtk2/2.24/GtkMenuItem.html), [Gtk
 
 ## Tag Attributes ##
 
-See the [GtkMenuItem](http://developer-old.gnome.org/gtk2/2.24/GtkMenuItem.html#GtkMenuItem.object-hierarchy), [GtkCheckMenuItem](http://developer-old.gnome.org/gtk2/2.24/gtk2-gtkcheckmenuitem.html#gtk-gtkcheckmenuitem.object-hierarchy), [GtkRadioMenuItem](http://developer-old.gnome.org/gtk2/2.24/GtkRadioMenuItem.html#GtkRadioMenuItem.object-hierarchy) or [GtkImageMenuItem](http://developer-old.gnome.org/gtk2/2.24/GtkImageMenuItem.html#GtkImageMenuItem.object-hierarchy) widget and ancestor class properties.
+See the GtkMenuItem, GtkCheckMenuItem, GtkRadioMenuItem or GtkImageMenuItem widget and ancestor class properties.
 
 The following custom tag attributes are available:
 
@@ -37,10 +38,10 @@ The following custom tag attributes are available:
 | block-function-signals | Block signal emissions from functions | `true` or `false` | 0.7.21 |
 | file-monitor | Emit signal when input file(s) change | `true` or `false` | 0.8.1 |
 | auto-refresh | Auto refresh when input file(s) change | `true` or `false` | 0.8.1 |
-| accel-key | Accelerator key | A decimal or hexadecimal value ([full list](http://git.gnome.org/browse/gtk+/plain/gdk/gdkkeysyms.h)) | 0.7.21 |
-| accel-mods<sup>[1]</sup> | Accelerator modifiers | A decimal or hexadecimal value ([full list](http://git.gnome.org/browse/gtk+/plain/gdk/gdktypes.h)) | 0.7.21 |
+| accel-key | Accelerator key | A decimal or hexadecimal value ([full list](https://gitlab.gnome.org/GNOME/gtk/-/blob/main/gdk/gdkkeysyms.h)) | 0.7.21 |
+| accel-mods<sup>[1]</sup> | Accelerator modifiers | A decimal or hexadecimal value ([full list](https://gitlab.gnome.org/GNOME/gtk/-/blob/main/gdk/gdktypes.h)) | 0.7.21 |
 | icon-name<sup>[2]</sup> | GTK theme icon name |  | 0.7.21 |
-| stock-id | GTK stock icon ID | `gtk-about`, `gtk-add`, ... ([full list](http://developer-old.gnome.org/gtk2/2.24/gtk2-Stock-Items.html#GTK-STOCK-ABOUT:CAPS)) | 0.7.21 |
+| stock-id | GTK stock icon ID | `gtk-about`, `gtk-add`, ... ([full list](https://developer-old.gnome.org/gtk2/2.24/gtk2-Stock-Items.html#GTK-STOCK-ABOUT:CAPS) - Gtk2) | 0.7.21 |
 | image-name | Image filename |  | 0.7.21 |
 | checkbox | Active state | `true` or `false` | 0.7.21 |
 | radiobutton | Active state | `true` or `false` | 0.7.21 |
@@ -73,7 +74,7 @@ Some of these may have tag attribute equivalents.
 
 ## Signals ##
 
-The default signal for the checkbox and radiobutton menuitem widgets is "[toggled](http://developer-old.gnome.org/gtk2/2.24/gtk2-gtkcheckmenuitem.html#GtkCheckMenuItem-toggled)", emitted when the state is changed, otherwise the default signal is "[activate](http://developer-old.gnome.org/gtk2/2.24/GtkMenuItem.html#GtkMenuItem-activate)", emitted when the item is activated.
+The default signal for the checkbox and radiobutton menuitem widgets is "toggled" ([Gtk2](https://developer-old.gnome.org/gtk2/2.24/gtk2-gtkcheckmenuitem.html#GtkCheckMenuItem-toggled), [Gtk3](https://docs.gtk.org/gtk3/signal.CheckMenuItem.toggled.html)), emitted when the state is changed, otherwise the default signal is "activate" ([Gtk2](https://developer-old.gnome.org/gtk2/2.24/GtkMenuItem.html#GtkMenuItem-activate), [Gtk3](https://docs.gtk.org/gtk3/signal.MenuItem.activate.html)), emitted when the item is activated.
 
 All widgets emit the "activate" signal.
 
@@ -81,7 +82,8 @@ The "file-changed" signal is emitted if file-monitor is true and the input file 
 
 The following signals are connected-up for all widgets:
 
-[button-press-event](http://developer-old.gnome.org/gtk2/2.24/GtkWidget.html#GtkWidget-button-press-event), [button-release-event](http://developer-old.gnome.org/gtk2/2.24/GtkWidget.html#GtkWidget-button-release-event), [configure-event](http://developer-old.gnome.org/gtk2/2.24/GtkWidget.html#GtkWidget-configure-event), [enter-notify-event](http://developer-old.gnome.org/gtk2/2.24/GtkWidget.html#GtkWidget-enter-notify-event), [leave-notify-event](http://developer-old.gnome.org/gtk2/2.24/GtkWidget.html#GtkWidget-leave-notify-event), [focus-in-event](http://developer-old.gnome.org/gtk2/2.24/GtkWidget.html#GtkWidget-focus-in-event), [focus-out-event](http://developer-old.gnome.org/gtk2/2.24/GtkWidget.html#GtkWidget-focus-out-event), [hide](http://developer-old.gnome.org/gtk2/2.24/GtkWidget.html#GtkWidget-hide), [show](http://developer-old.gnome.org/gtk2/2.24/GtkWidget.html#GtkWidget-show), [realize](http://developer-old.gnome.org/gtk2/2.24/GtkWidget.html#GtkWidget-realize), [key-press-event](http://developer-old.gnome.org/gtk2/2.24/GtkWidget.html#GtkWidget-key-press-event), [key-release-event](http://developer-old.gnome.org/gtk2/2.24/GtkWidget.html#GtkWidget-key-release-event), [map-event](http://developer-old.gnome.org/gtk2/2.24/GtkWidget.html#GtkWidget-map-event), [unmap-event](http://developer-old.gnome.org/gtk2/2.24/GtkWidget.html#GtkWidget-unmap-event)
+__Gtk2:__  [button-press-event](https://developer-old.gnome.org/gtk2/2.24/GtkWidget.html#GtkWidget-button-press-event), [button-release-event](https://developer-old.gnome.org/gtk2/2.24/GtkWidget.html#GtkWidget-button-release-event), [configure-event](https://developer-old.gnome.org/gtk2/2.24/GtkWidget.html#GtkWidget-configure-event), [enter-notify-event](https://developer-old.gnome.org/gtk2/2.24/GtkWidget.html#GtkWidget-enter-notify-event), [leave-notify-event](https://developer-old.gnome.org/gtk2/2.24/GtkWidget.html#GtkWidget-leave-notify-event), [focus-in-event](https://developer-old.gnome.org/gtk2/2.24/GtkWidget.html#GtkWidget-focus-in-event), [focus-out-event](https://developer-old.gnome.org/gtk2/2.24/GtkWidget.html#GtkWidget-focus-out-event), [hide](https://developer-old.gnome.org/gtk2/2.24/GtkWidget.html#GtkWidget-hide), [show](https://developer-old.gnome.org/gtk2/2.24/GtkWidget.html#GtkWidget-show), [realize](https://developer-old.gnome.org/gtk2/2.24/GtkWidget.html#GtkWidget-realize), [key-press-event](https://developer-old.gnome.org/gtk2/2.24/GtkWidget.html#GtkWidget-key-press-event), [key-release-event](https://developer-old.gnome.org/gtk2/2.24/GtkWidget.html#GtkWidget-key-release-event), [map-event](https://developer-old.gnome.org/gtk2/2.24/GtkWidget.html#GtkWidget-map-event), [unmap-event](https://developer-old.gnome.org/gtk2/2.24/GtkWidget.html#GtkWidget-unmap-event)
+__Gtk3:__  [button-press-event](https://docs.gtk.org/gtk3/signal.Widget.button-press-event.html), [button-release-event](https://docs.gtk.org/gtk3/signal.Widget.button-release-event.html), [configure-event](https://docs.gtk.org/gtk3/signal.Widget.configure-event.html), [enter-notify-event](https://docs.gtk.org/gtk3/signal.Widget.enter-notify-event.html), [leave-notify-event](https://docs.gtk.org/gtk3/signal.Widget.leave-notify-event.html), [focus-in-event](https://docs.gtk.org/gtk3/signal.Widget.focus-in-event.html), [focus-out-event](https://docs.gtk.org/gtk3/signal.Widget.focus-out-event.html), [hide](https://docs.gtk.org/gtk3/signal.Widget.hide.html), [show](https://docs.gtk.org/gtk3/signal.Widget.show.html), [realize](https://docs.gtk.org/gtk3/signal.Widget.realize.html), [key-press-event](https://docs.gtk.org/gtk3/signal.Widget.key-press-event.html), [key-release-event](https://docs.gtk.org/gtk3/signal.Widget.key-release-event.html), [map-event](https://docs.gtk.org/gtk3/signal.Widget.map-event.html), [unmap-event](https://docs.gtk.org/gtk3/signal.Widget.unmap-event.html)
 
 ## Functions ##
 
@@ -106,7 +108,7 @@ The following general functions can be performed by any widget capable of emitti
 | exit | Exit dialog | A value for the `EXIT` variable |  |
 | closewindow | Close dialog | Variable name |  |
 | launch | Launch dialog | Variable name |  |
-| presentwindow | [Present](http://developer-old.gnome.org/gtk2/2.24/GtkWindow.html#gtk-window-present) dialog | Variable name | 0.8.1 |
+| presentwindow | Present dialog | Variable name | 0.8.1 |
 
 ## Conditions ##
 

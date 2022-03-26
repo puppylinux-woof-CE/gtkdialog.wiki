@@ -1,7 +1,8 @@
 # entry widget #
 
-A [GtkEntry](http://developer-old.gnome.org/gtk2/2.24/GtkEntry.html)
+Gtk2: A [GtkEntry](https://developer-old.gnome.org/gtk2/2.24/GtkEntry.html)
 
+Gtk3: A [GtkEntry](https://docs.gtk.org/gtk3/class.Entry.html)
 
 ---
 
@@ -28,7 +29,7 @@ A [GtkEntry](http://developer-old.gnome.org/gtk2/2.24/GtkEntry.html)
 
 ## Tag Attributes ##
 
-See the [GtkEntry](http://developer-old.gnome.org/gtk2/2.24/GtkEntry.html#GtkEntry.object-hierarchy) widget and ancestor class properties.
+See the GtkEntry widget and ancestor class properties.
 
 The following custom tag attributes are available:
 
@@ -41,7 +42,7 @@ The following custom tag attributes are available:
 | auto-refresh | Auto refresh when input file(s) change | `true` or `false` | 0.8.1 |
 | fs-action | fileselect function action type | `file`, `newfile`, `folder` or `newfolder` | 0.7.21 |
 | fs-filters | fileselect function pattern file filters | _pattern_`|`_pattern_`|`... | 0.7.21 |
-| fs-filters-mime | fileselect function mime-type file filters | _mime/type_`|`_mime/type_`|`... ([common types](http://en.wikipedia.org/wiki/Internet_media_type#List_of_common_media_types)) | 0.7.21 |
+| fs-filters-mime | fileselect function mime-type file filters | _mime/type_`|`_mime/type_`|`... ([common types](https://en.wikipedia.org/wiki/Internet_media_type#List_of_common_media_types)) | 0.7.21 |
 | fs-folder | fileselect function current folder |  | 0.7.21 |
 | fs-title | fileselect function dialog title |  | 0.7.21 |
 
@@ -75,15 +76,16 @@ Some of these may have tag attribute equivalents.
 
 The default signal is "changed", emitted when typing into the entry.
 
-The "[activate](http://developer-old.gnome.org/gtk2/2.24/GtkEntry.html#GtkEntry-activate)" signal is emitted when the user activates the entry with the Enter key (since 0.7.21).
+The "activate" ([Gtk2](https://developer-old.gnome.org/gtk2/2.24/GtkEntry.html#GtkEntry-activate), [Gtk3](https://docs.gtk.org/gtk3/vfunc.Entry.activate.html)) signal is emitted when the user activates the entry with the Enter key (since 0.7.21).
 
-For GTK+ 2.16 and later, the "[icon-press](http://developer-old.gnome.org/gtk2/2.24/GtkEntry.html#GtkEntry-icon-press)" and "[icon-release](http://developer-old.gnome.org/gtk2/2.24/GtkEntry.html#GtkEntry-icon-release)" signals are emitted when an activatable icon is pressed or released, but these signal names will be prefixed with either "primary-" or "secondary-" to indicate the source icon (since 0.7.21).
+For GTK+ 2.16 and later, the "[icon-press](https://developer-old.gnome.org/gtk2/2.24/GtkEntry.html#GtkEntry-icon-press)" and "[icon-release](https://developer-old.gnome.org/gtk2/2.24/GtkEntry.html#GtkEntry-icon-release)" signals are emitted when an activatable icon is pressed or released, but these signal names will be prefixed with either "primary-" or "secondary-" to indicate the source icon (since 0.7.21).
 
 The "file-changed" signal is emitted if file-monitor is true and the input file being monitored has changed.
 
 The following signals are connected-up for all widgets:
 
-[button-press-event](http://developer-old.gnome.org/gtk2/2.24/GtkWidget.html#GtkWidget-button-press-event), [button-release-event](http://developer-old.gnome.org/gtk2/2.24/GtkWidget.html#GtkWidget-button-release-event), [configure-event](http://developer-old.gnome.org/gtk2/2.24/GtkWidget.html#GtkWidget-configure-event), [enter-notify-event](http://developer-old.gnome.org/gtk2/2.24/GtkWidget.html#GtkWidget-enter-notify-event), [leave-notify-event](http://developer-old.gnome.org/gtk2/2.24/GtkWidget.html#GtkWidget-leave-notify-event), [focus-in-event](http://developer-old.gnome.org/gtk2/2.24/GtkWidget.html#GtkWidget-focus-in-event), [focus-out-event](http://developer-old.gnome.org/gtk2/2.24/GtkWidget.html#GtkWidget-focus-out-event), [hide](http://developer-old.gnome.org/gtk2/2.24/GtkWidget.html#GtkWidget-hide), [show](http://developer-old.gnome.org/gtk2/2.24/GtkWidget.html#GtkWidget-show), [realize](http://developer-old.gnome.org/gtk2/2.24/GtkWidget.html#GtkWidget-realize), [key-press-event](http://developer-old.gnome.org/gtk2/2.24/GtkWidget.html#GtkWidget-key-press-event), [key-release-event](http://developer-old.gnome.org/gtk2/2.24/GtkWidget.html#GtkWidget-key-release-event), [map-event](http://developer-old.gnome.org/gtk2/2.24/GtkWidget.html#GtkWidget-map-event), [unmap-event](http://developer-old.gnome.org/gtk2/2.24/GtkWidget.html#GtkWidget-unmap-event)
+__Gtk2:__  [button-press-event](https://developer-old.gnome.org/gtk2/2.24/GtkWidget.html#GtkWidget-button-press-event), [button-release-event](https://developer-old.gnome.org/gtk2/2.24/GtkWidget.html#GtkWidget-button-release-event), [configure-event](https://developer-old.gnome.org/gtk2/2.24/GtkWidget.html#GtkWidget-configure-event), [enter-notify-event](https://developer-old.gnome.org/gtk2/2.24/GtkWidget.html#GtkWidget-enter-notify-event), [leave-notify-event](https://developer-old.gnome.org/gtk2/2.24/GtkWidget.html#GtkWidget-leave-notify-event), [focus-in-event](https://developer-old.gnome.org/gtk2/2.24/GtkWidget.html#GtkWidget-focus-in-event), [focus-out-event](https://developer-old.gnome.org/gtk2/2.24/GtkWidget.html#GtkWidget-focus-out-event), [hide](https://developer-old.gnome.org/gtk2/2.24/GtkWidget.html#GtkWidget-hide), [show](https://developer-old.gnome.org/gtk2/2.24/GtkWidget.html#GtkWidget-show), [realize](https://developer-old.gnome.org/gtk2/2.24/GtkWidget.html#GtkWidget-realize), [key-press-event](https://developer-old.gnome.org/gtk2/2.24/GtkWidget.html#GtkWidget-key-press-event), [key-release-event](https://developer-old.gnome.org/gtk2/2.24/GtkWidget.html#GtkWidget-key-release-event), [map-event](https://developer-old.gnome.org/gtk2/2.24/GtkWidget.html#GtkWidget-map-event), [unmap-event](https://developer-old.gnome.org/gtk2/2.24/GtkWidget.html#GtkWidget-unmap-event)
+__Gtk3:__  [button-press-event](https://docs.gtk.org/gtk3/signal.Widget.button-press-event.html), [button-release-event](https://docs.gtk.org/gtk3/signal.Widget.button-release-event.html), [configure-event](https://docs.gtk.org/gtk3/signal.Widget.configure-event.html), [enter-notify-event](https://docs.gtk.org/gtk3/signal.Widget.enter-notify-event.html), [leave-notify-event](https://docs.gtk.org/gtk3/signal.Widget.leave-notify-event.html), [focus-in-event](https://docs.gtk.org/gtk3/signal.Widget.focus-in-event.html), [focus-out-event](https://docs.gtk.org/gtk3/signal.Widget.focus-out-event.html), [hide](https://docs.gtk.org/gtk3/signal.Widget.hide.html), [show](https://docs.gtk.org/gtk3/signal.Widget.show.html), [realize](https://docs.gtk.org/gtk3/signal.Widget.realize.html), [key-press-event](https://docs.gtk.org/gtk3/signal.Widget.key-press-event.html), [key-release-event](https://docs.gtk.org/gtk3/signal.Widget.key-release-event.html), [map-event](https://docs.gtk.org/gtk3/signal.Widget.map-event.html), [unmap-event](https://docs.gtk.org/gtk3/signal.Widget.unmap-event.html)
 
 ## Functions ##
 
@@ -112,7 +114,7 @@ The following general functions can be performed by any widget capable of emitti
 | exit | Exit dialog | A value for the `EXIT` variable |  |
 | closewindow | Close dialog | Variable name |  |
 | launch | Launch dialog | Variable name |  |
-| presentwindow | [Present](http://developer-old.gnome.org/gtk2/2.24/GtkWindow.html#gtk-window-present) dialog | Variable name | 0.8.1 |
+| presentwindow | Present dialog | Variable name | 0.8.1 |
 
 ## Conditions ##
 

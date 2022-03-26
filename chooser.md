@@ -1,7 +1,8 @@
 # chooser widget #
 
-A [GtkFileChooserWidget](http://developer-old.gnome.org/gtk2/2.24/GtkFileChooserWidget.html) that uses [GtkFileChooser](http://developer-old.gnome.org/gtk2/2.24/GtkFileChooser.html)
+Gtk2: A [GtkFileChooserWidget](https://developer-old.gnome.org/gtk2/2.24/GtkFileChooserWidget.html) that uses [GtkFileChooser](https://developer-old.gnome.org/gtk2/2.24/GtkFileChooser.html)
 
+Gtk2: A [GtkFileChooserWidget](https://docs.gtk.org/gtk3/class.FileChooserWidget.html) that uses [GtkFileChooser](https://docs.gtk.org/gtk3/iface.FileChooser.html)
 
 ---
 
@@ -26,7 +27,7 @@ A [GtkFileChooserWidget](http://developer-old.gnome.org/gtk2/2.24/GtkFileChooser
 
 ## Tag Attributes ##
 
-See the [GtkCheckButton](http://developer-old.gnome.org/gtk2/2.24/GtkCheckButton.html#GtkCheckButton.object-hierarchy) widget and ancestor class properties.
+See the GtkCheckButton widget and ancestor class properties.
 
 The following custom tag attributes are available:
 
@@ -35,7 +36,7 @@ The following custom tag attributes are available:
 | block-function-signals | Block signal emissions from functions | `true` or `false` | 0.7.21 |
 | default-file<sup>[1]</sup> |	Initial file selection | A file absolute path | 0.8.5|
 | fs-filters<sup>[2]</sup> | fileselect function pattern file filters | `pattern|pattern|…` | 0.8.5 |
-| fs-filters-mime<sup>[2]</sup> | fileselect function mime-type file filters | ... ([common types](http://en.wikipedia.org/wiki/Internet_media_type#List_of_common_media_types)) | 0.8.5 |
+| fs-filters-mime<sup>[2]</sup> | fileselect function mime-type file filters | ... ([common types](https://en.wikipedia.org/wiki/Internet_media_type#List_of_common_media_types)) | 0.8.5 |
 
 ## Directives ##
 
@@ -59,7 +60,7 @@ Some of these may have tag attribute equivalents.
 
 ## Signals ##
 
-The default signal is "[file-activated](https://developer-old.gnome.org/gtk2/2.24/GtkFileChooser.html#GtkFileChooser-file-activated)", emitted when the user "activates" a file in the file chooser. This can happen by double-clicking on a file in the file list, or by pressing Enter.
+The default signal is "file-activated" ([Gtk2](https://developer-old.gnome.org/gtk2/2.24/GtkFileChooser.html#GtkFileChooser-file-activated), [Gtk3](https://docs.gtk.org/gtk3/signal.FileChooser.file-activated.html)) emitted when the user "activates" a file in the file chooser. This can happen by double-clicking on a file in the file list, or by pressing Enter.
 
 The "selection-changed" signal is emitted when there is a change in the set of selected files in the file list.
 
@@ -71,7 +72,8 @@ The "confirm-overwrite" signal is emitted whenever it would be appropriate to pr
 
 The following signals are connected-up for all widgets:
 
-[button-press-event](http://developer-old.gnome.org/gtk2/2.24/GtkWidget.html#GtkWidget-button-press-event), [button-release-event](http://developer-old.gnome.org/gtk2/2.24/GtkWidget.html#GtkWidget-button-release-event), [configure-event](http://developer-old.gnome.org/gtk2/2.24/GtkWidget.html#GtkWidget-configure-event), [enter-notify-event](http://developer-old.gnome.org/gtk2/2.24/GtkWidget.html#GtkWidget-enter-notify-event), [leave-notify-event](http://developer-old.gnome.org/gtk2/2.24/GtkWidget.html#GtkWidget-leave-notify-event), [focus-in-event](http://developer-old.gnome.org/gtk2/2.24/GtkWidget.html#GtkWidget-focus-in-event), [focus-out-event](http://developer-old.gnome.org/gtk2/2.24/GtkWidget.html#GtkWidget-focus-out-event), [hide](http://developer-old.gnome.org/gtk2/2.24/GtkWidget.html#GtkWidget-hide), [show](http://developer-old.gnome.org/gtk2/2.24/GtkWidget.html#GtkWidget-show), [realize](http://developer-old.gnome.org/gtk2/2.24/GtkWidget.html#GtkWidget-realize), [key-press-event](http://developer-old.gnome.org/gtk2/2.24/GtkWidget.html#GtkWidget-key-press-event), [key-release-event](http://developer-old.gnome.org/gtk2/2.24/GtkWidget.html#GtkWidget-key-release-event), [map-event](http://developer-old.gnome.org/gtk2/2.24/GtkWidget.html#GtkWidget-map-event), [unmap-event](http://developer-old.gnome.org/gtk2/2.24/GtkWidget.html#GtkWidget-unmap-event)
+__Gtk2:__  [button-press-event](https://developer-old.gnome.org/gtk2/2.24/GtkWidget.html#GtkWidget-button-press-event), [button-release-event](https://developer-old.gnome.org/gtk2/2.24/GtkWidget.html#GtkWidget-button-release-event), [configure-event](https://developer-old.gnome.org/gtk2/2.24/GtkWidget.html#GtkWidget-configure-event), [enter-notify-event](https://developer-old.gnome.org/gtk2/2.24/GtkWidget.html#GtkWidget-enter-notify-event), [leave-notify-event](https://developer-old.gnome.org/gtk2/2.24/GtkWidget.html#GtkWidget-leave-notify-event), [focus-in-event](https://developer-old.gnome.org/gtk2/2.24/GtkWidget.html#GtkWidget-focus-in-event), [focus-out-event](https://developer-old.gnome.org/gtk2/2.24/GtkWidget.html#GtkWidget-focus-out-event), [hide](https://developer-old.gnome.org/gtk2/2.24/GtkWidget.html#GtkWidget-hide), [show](https://developer-old.gnome.org/gtk2/2.24/GtkWidget.html#GtkWidget-show), [realize](https://developer-old.gnome.org/gtk2/2.24/GtkWidget.html#GtkWidget-realize), [key-press-event](https://developer-old.gnome.org/gtk2/2.24/GtkWidget.html#GtkWidget-key-press-event), [key-release-event](https://developer-old.gnome.org/gtk2/2.24/GtkWidget.html#GtkWidget-key-release-event), [map-event](https://developer-old.gnome.org/gtk2/2.24/GtkWidget.html#GtkWidget-map-event), [unmap-event](https://developer-old.gnome.org/gtk2/2.24/GtkWidget.html#GtkWidget-unmap-event)
+__Gtk3:__  [button-press-event](https://docs.gtk.org/gtk3/signal.Widget.button-press-event.html), [button-release-event](https://docs.gtk.org/gtk3/signal.Widget.button-release-event.html), [configure-event](https://docs.gtk.org/gtk3/signal.Widget.configure-event.html), [enter-notify-event](https://docs.gtk.org/gtk3/signal.Widget.enter-notify-event.html), [leave-notify-event](https://docs.gtk.org/gtk3/signal.Widget.leave-notify-event.html), [focus-in-event](https://docs.gtk.org/gtk3/signal.Widget.focus-in-event.html), [focus-out-event](https://docs.gtk.org/gtk3/signal.Widget.focus-out-event.html), [hide](https://docs.gtk.org/gtk3/signal.Widget.hide.html), [show](https://docs.gtk.org/gtk3/signal.Widget.show.html), [realize](https://docs.gtk.org/gtk3/signal.Widget.realize.html), [key-press-event](https://docs.gtk.org/gtk3/signal.Widget.key-press-event.html), [key-release-event](https://docs.gtk.org/gtk3/signal.Widget.key-release-event.html), [map-event](https://docs.gtk.org/gtk3/signal.Widget.map-event.html), [unmap-event](https://docs.gtk.org/gtk3/signal.Widget.unmap-event.html)
 
 ## Functions ##
 
@@ -97,7 +99,7 @@ The following general functions can be performed by any widget capable of emitti
 | exit | Exit dialog | A value for the `EXIT` variable |  |
 | closewindow | Close dialog | Variable name |  |
 | launch | Launch dialog | Variable name | 0.8.1 |
-| presentwindow | [Present](http://developer-old.gnome.org/gtk2/2.24/GtkWindow.html#gtk-window-present) dialog | Variable name | 0.8.1 |
+| presentwindow | [Present](https://developer-old.gnome.org/gtk2/2.24/GtkWindow.html#gtk-window-present) dialog | Variable name | 0.8.1 |
 
 ## Conditions ##
 

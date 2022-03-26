@@ -1,7 +1,8 @@
 # colorbutton widget #
 
-A [GtkColorButton](http://developer-old.gnome.org/gtk2/2.24/GtkColorButton.html)
+Gtk2: A [GtkColorButton](https://developer-old.gnome.org/gtk2/2.24/GtkColorButton.html)
 
+Gtk3: A [GtkColorButton](https://docs.gtk.org/gtk3/class.ColorButton.html)
 
 ---
 
@@ -26,7 +27,7 @@ A [GtkColorButton](http://developer-old.gnome.org/gtk2/2.24/GtkColorButton.html)
 
 ## Tag Attributes ##
 
-See the [GtkColorButton](http://developer-old.gnome.org/gtk2/2.24/GtkColorButton.html#GtkColorButton.object-hierarchy) widget and ancestor class properties.
+See the GtkColorButton widget and ancestor class properties.
 
 The following custom tag attributes are available:
 
@@ -64,13 +65,14 @@ Some of these may have tag attribute equivalents.
 
 ## Signals ##
 
-The default signal is "[color-set](http://developer-old.gnome.org/gtk2/2.24/GtkColorButton.html#GtkColorButton-color-set)", emitted when the user selects a colour.
+The default signal is "color-set" ([Gtk2](https://developer-old.gnome.org/gtk2/2.24/GtkColorButton.html#GtkColorButton-color-set), [Gtk3](https://docs.gtk.org/gtk3/signal.ColorButton.color-set.html)), emitted when the user selects a colour.
 
 The "file-changed" signal is emitted if file-monitor is true and the input file being monitored has changed.
 
 The following signals are connected-up for all widgets:
 
-[button-press-event](http://developer-old.gnome.org/gtk2/2.24/GtkWidget.html#GtkWidget-button-press-event), [button-release-event](http://developer-old.gnome.org/gtk2/2.24/GtkWidget.html#GtkWidget-button-release-event), [configure-event](http://developer-old.gnome.org/gtk2/2.24/GtkWidget.html#GtkWidget-configure-event), [enter-notify-event](http://developer-old.gnome.org/gtk2/2.24/GtkWidget.html#GtkWidget-enter-notify-event), [leave-notify-event](http://developer-old.gnome.org/gtk2/2.24/GtkWidget.html#GtkWidget-leave-notify-event), [focus-in-event](http://developer-old.gnome.org/gtk2/2.24/GtkWidget.html#GtkWidget-focus-in-event), [focus-out-event](http://developer-old.gnome.org/gtk2/2.24/GtkWidget.html#GtkWidget-focus-out-event), [hide](http://developer-old.gnome.org/gtk2/2.24/GtkWidget.html#GtkWidget-hide), [show](http://developer-old.gnome.org/gtk2/2.24/GtkWidget.html#GtkWidget-show), [realize](http://developer-old.gnome.org/gtk2/2.24/GtkWidget.html#GtkWidget-realize), [key-press-event](http://developer-old.gnome.org/gtk2/2.24/GtkWidget.html#GtkWidget-key-press-event), [key-release-event](http://developer-old.gnome.org/gtk2/2.24/GtkWidget.html#GtkWidget-key-release-event), [map-event](http://developer-old.gnome.org/gtk2/2.24/GtkWidget.html#GtkWidget-map-event), [unmap-event](http://developer-old.gnome.org/gtk2/2.24/GtkWidget.html#GtkWidget-unmap-event)
+__Gtk2:__  [button-press-event](https://developer-old.gnome.org/gtk2/2.24/GtkWidget.html#GtkWidget-button-press-event), [button-release-event](https://developer-old.gnome.org/gtk2/2.24/GtkWidget.html#GtkWidget-button-release-event), [configure-event](https://developer-old.gnome.org/gtk2/2.24/GtkWidget.html#GtkWidget-configure-event), [enter-notify-event](https://developer-old.gnome.org/gtk2/2.24/GtkWidget.html#GtkWidget-enter-notify-event), [leave-notify-event](https://developer-old.gnome.org/gtk2/2.24/GtkWidget.html#GtkWidget-leave-notify-event), [focus-in-event](https://developer-old.gnome.org/gtk2/2.24/GtkWidget.html#GtkWidget-focus-in-event), [focus-out-event](https://developer-old.gnome.org/gtk2/2.24/GtkWidget.html#GtkWidget-focus-out-event), [hide](https://developer-old.gnome.org/gtk2/2.24/GtkWidget.html#GtkWidget-hide), [show](https://developer-old.gnome.org/gtk2/2.24/GtkWidget.html#GtkWidget-show), [realize](https://developer-old.gnome.org/gtk2/2.24/GtkWidget.html#GtkWidget-realize), [key-press-event](https://developer-old.gnome.org/gtk2/2.24/GtkWidget.html#GtkWidget-key-press-event), [key-release-event](https://developer-old.gnome.org/gtk2/2.24/GtkWidget.html#GtkWidget-key-release-event), [map-event](https://developer-old.gnome.org/gtk2/2.24/GtkWidget.html#GtkWidget-map-event), [unmap-event](https://developer-old.gnome.org/gtk2/2.24/GtkWidget.html#GtkWidget-unmap-event)
+__Gtk3:__  [button-press-event](https://docs.gtk.org/gtk3/signal.Widget.button-press-event.html), [button-release-event](https://docs.gtk.org/gtk3/signal.Widget.button-release-event.html), [configure-event](https://docs.gtk.org/gtk3/signal.Widget.configure-event.html), [enter-notify-event](https://docs.gtk.org/gtk3/signal.Widget.enter-notify-event.html), [leave-notify-event](https://docs.gtk.org/gtk3/signal.Widget.leave-notify-event.html), [focus-in-event](https://docs.gtk.org/gtk3/signal.Widget.focus-in-event.html), [focus-out-event](https://docs.gtk.org/gtk3/signal.Widget.focus-out-event.html), [hide](https://docs.gtk.org/gtk3/signal.Widget.hide.html), [show](https://docs.gtk.org/gtk3/signal.Widget.show.html), [realize](https://docs.gtk.org/gtk3/signal.Widget.realize.html), [key-press-event](https://docs.gtk.org/gtk3/signal.Widget.key-press-event.html), [key-release-event](https://docs.gtk.org/gtk3/signal.Widget.key-release-event.html), [map-event](https://docs.gtk.org/gtk3/signal.Widget.map-event.html), [unmap-event](https://docs.gtk.org/gtk3/signal.Widget.unmap-event.html)
 
 ## Functions ##
 
@@ -96,7 +98,7 @@ The following general functions can be performed by any widget capable of emitti
 | exit | Exit dialog | A value for the `EXIT` variable |  |
 | closewindow | Close dialog | Variable name |  |
 | launch | Launch dialog | Variable name |  |
-| presentwindow | [Present](http://developer-old.gnome.org/gtk2/2.24/GtkWindow.html#gtk-window-present) dialog | Variable name | 0.8.1 |
+| presentwindow | Present dialog | Variable name | 0.8.1 |
 
 ## Conditions ##
 
@@ -121,7 +123,7 @@ true means "true", "yes" or a non-zero value, false means "false", "no" or zero,
 
 ## Notes ##
 
-1. Setting the "[use-alpha](http://developer-old.gnome.org/gtk2/2.24/GtkColorButton.html#GtkColorButton--use-alpha)" tag attribute to true will enable alpha selection. Alpha can be passed in following the _#rrggbb_ value separated by a '`|`' character, or via the "[alpha](http://developer-old.gnome.org/gtk2/2.24/GtkColorButton.html#GtkColorButton--alpha)" tag attribute. Although the colour selection dialog displays alpha as an 8bit 0-255 value, GTK+ and Gtkdialog manage it as a 16bit 0-65535 value and therefore it'll require converting between the two formats. To convert from 8bit to 16bit use `alpha * 257` and from 16bit to 8bit use `(alpha + 257 / 2) / 257`.
+1. Setting the "use-alpha" ([Gtk2](https://developer-old.gnome.org/gtk2/2.24/GtkColorButton.html#GtkColorButton--use-alpha), [Gtk3](https://docs.gtk.org/gtk3/property.ColorButton.use-alpha.html))" tag attribute to true will enable alpha selection. Alpha can be passed in following the _#rrggbb_ value separated by a '`|`' character, or via the "alpha" ([Gtk2](https://developer-old.gnome.org/gtk2/2.24/GtkColorButton.html#GtkColorButton--alpha), [Gtk3](https://docs.gtk.org/gtk3/property.ColorButton.alpha.html)) tag attribute. Although the colour selection dialog displays alpha as an 8bit 0-255 value, GTK+ and Gtkdialog manage it as a 16bit 0-65535 value and therefore it'll require converting between the two formats. To convert from 8bit to 16bit use `alpha * 257` and from 16bit to 8bit use `(alpha + 257 / 2) / 257`.
 
 This widget was introduced in version 0.7.21.
 
