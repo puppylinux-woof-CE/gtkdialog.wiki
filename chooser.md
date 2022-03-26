@@ -124,7 +124,7 @@ true means "true", "yes" or a non-zero value, false means "false", "no" or zero,
 
 ## Notes ##
 
-1. The default file path takes precedence over the default directory. Versions < 0.4.8+ ignore this custom tag. Specify both the default file path and the default directory as a fall-back.
+1. The default file path takes precedence over the default directory. Versions < 0.8.5 ignore this custom tag. Specify both the default file path and the default directory as a fall-back.
 2. Files that match fs-filters are listed after files that match fs-filters-mine.
 3. This widget has no default dimensions. Use the height and/or width directives.
 4. For input and output directives data is always an absolute file path, as it can be set with the default-file custom tag. 
