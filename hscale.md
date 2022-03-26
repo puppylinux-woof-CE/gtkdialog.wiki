@@ -66,7 +66,7 @@ Some of these may have tag attribute equivalents.
 | action signal="_type_" condition="_type_" | Execute command on signal conditionally | Shell command | 0.8.3 |
 | action signal="_type_" condition="_type_" | Perform function on signal conditionally | _function_:_parameter_ | 0.8.3 |
 | action function="_type_" condition="_type_" | Perform function on default signal conditionally | _parameter_ | 0.8.3 |
-| item | Input data for marks and markup<sup>[1]</sup> | _value_ `|` _[position](https://developer-old.gnome.org/gtk2/2.24/gtk2-Standard-Enumerations.html#GtkPositionType)_ `|` _[markup](https://developer-old.gnome.org/pango/stable/PangoMarkupFormat.html)_ (optional) |  |
+| item | Input data for marks and markup<sup>[1]</sup> | _value_ | _position_<sup>([gtk2](https://developer-old.gnome.org/gtk2/2.24/gtk2-Standard-Enumerations.html#GtkPositionType))</sup><sup>([gtk3](https://docs.gtk.org/gtk3/enum.PositionType.html))</sup> `\|` _markup_<sup>([gtk2](https://developer-old.gnome.org/pango/stable/PangoMarkupFormat.html)</sup><sup>([gtk3](https://docs.gtk.org/Pango/pango_markup.html))</sup> (optional) |  |
 | output file | Data output target | Filename |  |
 
 ## Signals ##
