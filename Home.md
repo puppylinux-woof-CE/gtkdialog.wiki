@@ -8,7 +8,7 @@ This GitHub project is a continuation of Thunor's [Google Code hosted project](h
 
 As of 2013-04-02 Thunor had added GTK+ 3 support but not support for loading gtk.css stylesheets.
 
-There is a development forum available [here](https://www.murga-linux.com/puppy/viewtopic.php?t=69188).
+There is a development forum available [here](https://www.murga-linux.com/puppy/viewtopic.php?t=69188). (archived)
 
 As of 2021-11-10 @dimkr and @01micko have added basic Wayland compositor support for layers and screen anchoring (GTK+ 3 only).
 
