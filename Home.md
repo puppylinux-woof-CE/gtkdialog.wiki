@@ -49,7 +49,11 @@ László Pere's original [Gtkdialog homepage](https://linux.pte.hu/~pipas/gtkdia
 
   * The [Gtkdialog Application Index](https://www.murga-linux.com/puppy/viewtopic.php?t=69282)
 
+## More Gtkdialog
+
+  * Michael Czapski's excellent [Blog](https://blogs.czapski.id.au/category/demo-building/gtkdialog)
+
 ## Links ##
 
-  * Gtkdialog on [Freshmeat](https://freshmeat.net/projects/gtkdialog)
-  * Thunor: [Blog](https://thunor.org.uk)
+  * Gtkdialog on [Freshmeat](http://freshmeat.net/projects/gtkdialog)
+
