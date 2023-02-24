@@ -18,6 +18,8 @@ As of 2022-01-15 @step- has improved and fixed bugs in the chooser, edit, text a
 
 HTML documentation is in the doc/reference directory, and examples are in the examples directory. (The examples may be out of date and need testing.)
 
+More comprehensive documentation is found at the [Puppylinux Wiki](https://wikka.puppylinux.com/gtkdialog).
+
 Some old documentation is available [online](https://xpt.sourceforge.net/techdocs/language/gtkdialog/gtkde03-GtkdialogUserManual/) but be aware that it's very incomplete and has not been updated since at least 2007 although it is still informative for beginners.
 
 László Pere's original [Gtkdialog homepage](https://linux.pte.hu/~pipas/gtkdialog/) includes some useful information.
@@ -43,7 +45,7 @@ László Pere's original [Gtkdialog homepage](https://linux.pte.hu/~pipas/gtkdia
 
 ## Tips and Tricks ##
 
-  * Zigbert's excellent [Gtkdialog Tips](https://www.murga-linux.com/puppy/viewtopic.php?t=38608)
+  * Zigbert's excellent [Gtkdialog Tips](https://wikka.puppylinux.com/gtkdialogDocTips)
 
 ## Applications ##
 
