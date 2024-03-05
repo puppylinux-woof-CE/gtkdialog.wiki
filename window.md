@@ -32,7 +32,7 @@ The following custom tag attributes are available:
 
 | **Name** | **Description** | **Value** | **Since** |
 |:---------|:----------------|:----------|:----------|
-| image-name | Image filename |  | 0.8.1 |
+| image-name | Image filename for window icon |  | 0.8.1 |
 | block-function-signals | Block signal emissions from functions | `true` or `false` | 0.7.21 |
 | file-monitor | Emit signal when input file(s) change | `true` or `false` | 0.8.1 |
 | auto-refresh | Auto refresh when input file(s) change | `true` or `false` | 0.8.1 |
